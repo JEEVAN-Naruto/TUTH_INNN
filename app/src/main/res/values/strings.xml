@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">TruthIn</string>
+    <string name="brand_wordmark">TRUTHIN</string>
+    <string name="onboarding_tagline">Decode Every Label.</string>
+    <string name="onboarding_cta">Let\'s Scan</string>
+    <string name="onboarding_footnote">Instant barcode lookup, AI label checks &amp; personalized MatchMeter — stored locally on your device.</string>
+    <string name="home_greeting">Hi, Jeevan</string>
+    <string name="home_welcome_back">Welcome Back</string>
+    <string name="home_weekly_goal_title">Weekly Clean Eating Goal</string>
+    <string name="home_scan_label">Scan Label</string>
+    <string name="home_healthy_streak">Healthy Streak</string>
+    <string name="home_macro_board_title">Macro &amp; Additive Balance</string>
+    <string name="home_legend_healthy">Healthy</string>
+    <string name="home_legend_avoid">Avoid</string>
+    <string name="home_today_badge">Today</string>
+    <string name="product_score_title">Product Score</string>
+    <string name="scanner_photo_tab">Photo Label</string>
+    <string name="scanner_barcode_tab">Barcode</string>
+    <string name="scanner_analyze_cta">Analyze Package</string>
+    <string name="categories_tab">Categories</string>
+    <string name="compare_tab">Compare</string>
+    <string name="profile_title">Health Profile</string>
+    <string name="profile_add_blacklist">Add Blacklisted Ingredient</string>
+    <string name="tia_title">TIA Nutrition Assistant</string>
+    <string name="tia_subtitle">Grounded in your label &amp; health profile</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "TruthIn",
+  "description": "Packaged food barcode and multi-photo label scanner with claim fact-checking, 0-100 scoring, MatchMeter health rules, and TIA nutrition assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
